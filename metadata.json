@@ -1,0 +1,6 @@
+{
+  "name": "LipPhoneme",
+  "description": "Visual lip-reading and trainable mouth-shape viseme ML workbench that decodes uploaded selfie videos or live camera streams into raw English letters and phonetics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
